@@ -10,6 +10,27 @@ Public-source company research (owners, register, products, contacts) delivered 
 
 An **Agent Skill**: a `SKILL.md` file with instructions, plus helper files (`references/`, `scripts/`, `assets/`). It follows the open [Agent Skills](https://agentskills.io) format, so it works with any AI agent or LLM, not one vendor. The agent loads it only when your request matches. The skill's instructions are written in Arabic; the agent answers in your language.
 
+## Features
+
+- Researches a company from public sources: website, legal pages, social media, official registers and financial filings.
+- Covers identity, products, operations, locations and key public facts.
+- Collects everything in one structured dataset, then builds a professional PDF report.
+- For companies only: no private individuals.
+
+## Example prompts
+
+Just ask in plain language, in any language. For example:
+
+> Research 'Example GmbH' and make a PDF report
+
+> I have a meeting with this company tomorrow, what should I know?
+
+> Check this supplier before we sign
+
+## What you get
+
+A clean, sourced PDF company report.
+
 ## Install
 
 **Any coding agent** (Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf and more), one command:
@@ -36,6 +57,8 @@ MIT.
 <div dir="rtl">
 
 ## بالعربي
+
+بتبحث عن أي شركة من مصادر عامة، وبتطلعلك تقرير PDF مرتب. للشركات بس، مو للأشخاص.
 
 هاي سكل (Agent Skill) بتشتغل مع أي وكيل ذكاء اصطناعي أو أي LLM، مو بس Claude. ركّبها بأمر واحد: `npx skills add ahmadabushaar/company-research-report-pdf-Skill`، أو انسخ محتوى `SKILL.md` كتعليمات للموديل اللي بتستعملو.
 
